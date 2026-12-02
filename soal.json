@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Ketika seorang insinyur data melatih algoritma supervised learning untuk memprediksi harga rumah, syarat mutlak pada dataset supervised learning yang membedakannya dari metode pembelajaran mesin lain adalah...",
+    "pilihan": {
+      "A": "Data masukan dibiarkan mentah tanpa keterangan hasil akhir yang diinginkan",
+      "B": "Setiap baris data masukan wajib dipasangkan dengan nilai target atau kunci jawaban yang sudah diketahui kebenarannya",
+      "C": "Kumpulan data disusun secara acak tanpa memiliki hubungan sebab-akibat antarvariabel",
+      "D": "Algoritma langsung memprediksi data baru tanpa melalui tahap pelatihan maupun validasi",
+      "E": "Model mencari jalan keluar sendiri melalui mekanisme hadiah (reward) dan penalti"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Dalam proyek pengembangan AI pendeteksi penyakit daun jagung, tim riset menandai ribuan citra daun dengan keterangan kategori seperti \"Sehat\", \"Hawar Daun\", dan \"Karat Daun\" sebelum proses pelatihan dimulai. Tahapan pemberian keterangan kelas pada setiap data latih ini disebut...",
+    "pilihan": {
+      "A": "Data Cleaning",
+      "B": "Labeling (Pelabelan Data)",
+      "C": "Feature Extraction",
+      "D": "Model Exporting",
+      "E": "Data Augmentation"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Sebuah pabrik minuman membuat sistem penyortir botol cacat dan botol normal menggunakan kamera AI. Teknisi pabrik memisahkan ribuan foto botol ke dalam direktori bernama \"Botol_Normal\" dan \"Botol_Penyok\" sebelum melatih model. Fungsi utama dari pemisahan foto ke dalam direktori bernama tersebut adalah...",
+    "pilihan": {
+      "A": "Mengompresi ukuran berkas gambar agar tidak membebani kapasitas penyimpanan cloud",
+      "B": "Menyediakan label kelas yang jelas bagi data latih sehingga algoritma dapat mengenali karakteristik visual tiap kategori",
+      "C": "Menyesuaikan tingkat kecerahan dan kontras seluruh foto secara otomatis",
+      "D": "Memfilter foto-foto yang buram agar terhapus otomatis sebelum diproses sistem",
+      "E": "Menyimpan arsip foto ke dalam server lokal tanpa perlu menjalankan fase training"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Perusahaan perbankan menerapkan sistem kecerdasan buatan untuk menyaring pengajuan kredit nasabah menjadi dua status, yakni \"Layak Disetujui\" dan \"Berisiko Tinggi\", berdasarkan histori data nasabah lama yang telah divalidasi analis kredit. Studi kasus ini menerapkan pendekatan...",
+    "pilihan": {
+      "A": "Unsupervised learning dengan algoritma clustering",
+      "B": "Supervised learning dengan metode klasifikasi",
+      "C": "Reinforcement learning dengan perhitungan sistem reward",
+      "D": "Natural Language Processing untuk analisis dokumen medis",
+      "E": "Otomasi perangkat keras tanpa pemodelan kecerdasan buatan"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Dibandingkan dengan unsupervised learning, model supervised learning umumnya memiliki arah konvergensi pelatihan yang lebih terukur karena memiliki acuan yang jelas. Faktor utama yang membedakan mekanisme kerja kedua paradigma ini adalah...",
+    "pilihan": {
+      "A": "Kapasitas RAM yang dialokasikan saat menjalankan program pelatihan",
+      "B": "Ada atau tidaknya label target keluaran sebagai acuan belajar pada data latih",
+      "C": "Merek serta generasi kartu grafis (GPU) yang terpasang pada server",
+      "D": "Sintaks bahasa pemrograman yang dipakai untuk menyusun arsitektur model",
+      "E": "Banyaknya fungsi dan baris kode yang dibuat oleh pemrogram"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Seorang analis pemasaran menerapkan algoritma unsupervised learning pada jutaan data transaksi pelanggan yang belum memiliki kategori segmen sama sekali. Hasil utama yang diharapkan dari penerapan algoritma tersebut adalah...",
+    "pilihan": {
+      "A": "Mengukur persentase ketepatan prediksi terhadap label kunci jawaban",
+      "B": "Mengungkap pola tersembunyi, kemiripan karakteristik, atau pengelompokan alami di dalam kumpulan data",
+      "C": "Mengoreksi kesalahan ejaan pada ulasan teks pelanggan",
+      "D": "Memadatkan ukuran basis data transaksi agar hemat ruang penyimpanan",
+      "E": "Melacak alamat IP pengguna yang melakukan transaksi digital"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Sistem kamera keamanan di gudang logistik dilatih dengan ribuan rekaman gambar paket yang sudah dikategorikan secara manual menjadi \"Paket Kecil\", \"Paket Sedang\", dan \"Kardus Besar\". Ketika paket baru melintas di ban berjalan, sistem langsung mengenali ukurannya berdasarkan pola yang telah dipelajari. Jenis pemodelan AI yang bekerja pada sistem tersebut adalah...",
+    "pilihan": {
+      "A": "Supervised Learning berbasis klasifikasi data berlabel",
+      "B": "Unsupervised Learning berbasis pengelompokan (clustering) tanpa label",
+      "C": "Reinforcement Learning berbasis sistem poin penghargaan dan hukuman",
+      "D": "Natural Language Processing untuk analisis deskripsi teks",
+      "E": "Algoritma pemrosesan hirarki struktur dokumen HTML"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Dalam lomba karya ilmiah remaja, peserta diminta mendemonstrasikan prototipe AI pendeteksi ekspresi wajah berbasis web dalam waktu singkat tanpa menginstal pustaka pemrograman maupun menulis kode yang rumit. Alat berbasis web dari Google yang paling efisien untuk membuat model klasifikasi visual tersebut adalah...",
+    "pilihan": {
+      "A": "Google Teachable Machine",
+      "B": "OpenCV Framework",
+      "C": "TensorFlow Lite Compiler",
+      "D": "Visual Studio Code",
+      "E": "Android Studio IDE"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Disiplin ilmu dalam kecerdasan buatan yang melatih komputer agar mampu menafsirkan, menganalisis, dan mengekstrak makna dari data visual digital seperti foto maupun aliran video disebut...",
+    "pilihan": {
+      "A": "Natural Language Processing",
+      "B": "Computer Vision",
+      "C": "Database Management System",
+      "D": "Web Development",
+      "E": "Network Engineering"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Sebelum algoritma pengenalan wajah dapat memastikan identitas seseorang di pintu masuk gedung, sistem harus menjalankan fase feature extraction (ekstraksi fitur). Aktivitas yang terjadi pada fase ini adalah...",
+    "pilihan": {
+      "A": "Mengubah catatan teks kehadiran menjadi ringkasan laporan harian",
+      "B": "Mengidentifikasi kontur tepi, pola geometris wajah, gradasi warna, dan tekstur citra",
+      "C": "Menghitung sisa kapasitas memori pada kamera pengawas",
+      "D": "Mengirimkan paket data gambar melalui protokol jaringan lokal",
+      "E": "Menampilkan baris kode pemrograman pada layar antarmuka admin"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 11,
+    "pertanyaan": "Agar sistem inspeksi kualitas produk berbasis kamera dapat mendeteksi kecacatan barang secara akurat, pengembang harus menyusun tahapan pemrosesan secara sistematis. Urutan tahapan Computer Vision yang logis mulai dari awal hingga akhir adalah...",
+    "pilihan": {
+      "A": "Evaluasi Model -> Akuisisi Gambar -> Ekstraksi Fitur -> Pra-pemrosesan",
+      "B": "Akuisisi Gambar -> Pra-pemrosesan -> Ekstraksi Fitur -> Deteksi/Klasifikasi",
+      "C": "Deteksi/Klasifikasi -> Akuisisi Gambar -> Pra-pemrosesan -> Ekstraksi Fitur",
+      "D": "Pra-pemrosesan -> Evaluasi Model -> Akuisisi Gambar -> Ekstraksi Fitur",
+      "E": "Ekstraksi Fitur -> Deteksi/Klasifikasi -> Akuisisi Gambar -> Pra-pemrosesan"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 12,
+    "pertanyaan": "Mesin pemindai di bandara mampu menangkap foto paspor penumpang secara real-time, lalu mengekstrak rangkaian huruf dan angka nomor paspor menjadi teks digital yang bisa langsung masuk ke sistem imigrasi. Perpaduan teknologi yang memungkinkan proses ini adalah...",
+    "pilihan": {
+      "A": "Pemrograman Web Statis dan Pengelompokan Data",
+      "B": "Computer Vision dan Optical Character Recognition (OCR)",
+      "C": "Natural Language Processing dan Pemutaran Audio",
+      "D": "Unsupervised Clustering dan Sistem Kompresi Berkas",
+      "E": "Regresi Linear dan Pengolahan Lembar Kerja Spreadsheet"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 13,
+    "pertanyaan": "Panitia seminar nasional perlu menerbitkan 800 e-sertifikat berformat PDF yang memuat nama unik tiap peserta dan langsung mengirimkannya ke email masing-masing berdasarkan daftar hadir di Google Sheets. Solusi otomasi cloud yang paling praktis untuk menyelesaikan pekerjaan ini adalah...",
+    "pilihan": {
+      "A": "Membuat dan melampirkan file PDF satu per satu secara manual melalui kotak keluar email",
+      "B": "Menggunakan pengaya (add-on) AutoCrat / Mail Merge yang menghubungkan Google Sheets, template Google Docs, dan Google Drive",
+      "C": "Mengubah seluruh baris tabel Google Sheets menjadi halaman HTML statis tanpa skrip pengiriman",
+      "D": "Mengekspor data tabel ke berkas teks polos lalu mengirimkannya lewat koneksi Bluetooth",
+      "E": "Memasukkan data peserta berulang kali menggunakan perangkat mikrokontroler fisik"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 14,
+    "pertanyaan": "Ketika membangun sistem pembuatan tagihan pembayaran otomatis berbasis Mail Merge, Google Sheets memegang peranan vital dalam keseluruhan arsitektur sistem, yaitu sebagai...",
+    "pilihan": {
+      "A": "Komponen perangkat keras penyuplai daya listrik server",
+      "B": "Sumber data terstruktur (database) yang menyimpan variabel masukan sekaligus pemicu (trigger) untuk menghasilkan dokumen otomatis",
+      "C": "Perangkat lunak pengolah efek visual dan manipulasi foto",
+      "D": "Aplikasi peramban untuk merender tampilan halaman web di sisi pengguna",
+      "E": "Standar kabel transmisi data antarperangkat jaringan"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 15,
+    "pertanyaan": "Seorang siswa memilih Google Colab dibandingkan editor kode lokal saat merancang skrip Python untuk menarik data dari API cuaca secara berkala. Alasan teknis utama yang membuat Google Colab unggul untuk skenario ini adalah...",
+    "pilihan": {
+      "A": "Memungkinkan penulisan dan eksekusi kode Python langsung di lingkungan cloud melalui browser tanpa perlu konfigurasi instalasi lokal",
+      "B": "Berfungsi penuh menggantikan mesin basis data relasional berskala besar",
+      "C": "Mampu mengirimkan notifikasi pesan instan tanpa membutuhkan akses jaringan internet",
+      "D": "Mengompilasi seluruh logika skrip Python menjadi tampilan web statis secara otomatis",
+      "E": "Membebaskan pengembang dari kebutuhan kunci otentikasi (API Key) saat mengakses layanan luar"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 16,
+    "pertanyaan": "Dalam pembuatan bot layanan informasi akademik berbasis WhatsApp yang dijalankan lewat Google Colab, penyedia layanan WhatsApp API membutuhkan alamat URL publik (Webhook) untuk mengirimkan pesan masuk dari pengguna. Fungsi utama penggunaan layanan ngrok pada sistem ini adalah...",
+    "pilihan": {
+      "A": "Mencatat seluruh riwayat obrolan pengguna ke dalam baris tabel spreadsheet",
+      "B": "Membuka jalur terowongan (tunneling) aman yang mengekspos server/port lokal Google Colab ke alamat URL publik agar bisa diakses Webhook",
+      "C": "Mengoreksi kesalahan pengetikan pesan teks pengguna sebelum diproses bot",
+      "D": "Mengubah laporan dokumen PDF menjadi format gambar resolusi tinggi",
+      "E": "Mengambil alih peran Python dalam menyusun logika jawaban percakapan"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 17,
+    "pertanyaan": "Cermati mekanisme kerja bot pengecek jadwal pelajaran berikut: Siswa mengirim chat ke nomor WhatsApp -> Pesan ditangkap Webhook WhatsApp API -> Diteruskan via tunnel ngrok -> Skrip Python di Google Colab mencocokkan kata kunci dengan data di Google Sheets -> Bot mengirim jadwal ke WhatsApp siswa. Pola aliran kerja sistem otomasi tersebut menggambarkan tahapan...",
+    "pilihan": {
+      "A": "Pemrosesan Logika -> Balasan Keluaran -> Input Masukan -> Penyimpanan Data",
+      "B": "Input Masukan (Pesan WA) -> Penerusan/Jembatan (API & ngrok) -> Pemrosesan Logika & Data (Colab & Sheets) -> Balasan Keluaran (Respon WA)",
+      "C": "Balasan Keluaran -> Input Masukan -> Penerusan/Jembatan -> Pemrosesan Logika",
+      "D": "Penyimpanan Data -> Balasan Keluaran -> Penerusan/Jembatan -> Input Masukan",
+      "E": "Penerusan/Jembatan -> Input Masukan -> Penyimpanan Data -> Balasan Keluaran"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 18,
+    "pertanyaan": "Teknologi dalam ranah AI yang membekali mesin kemampuan untuk membaca, menafsirkan maksud, serta menyusun tanggapan menggunakan bahasa percakapan manusia sehari-hari dikenal sebagai...",
+    "pilihan": {
+      "A": "Natural Language Processing (NLP)",
+      "B": "Computer Vision",
+      "C": "Embedded Robotics",
+      "D": "Database Engineering",
+      "E": "Web Development"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 19,
+    "pertanyaan": "Pemanfaatan teknologi Natural Language Processing (NLP) yang paling umum dijumpai untuk menangani ribuan pertanyaan pelanggan secara simultan pada situs e-commerce adalah...",
+    "pilihan": {
+      "A": "Palang pintu parkir otomatis yang membaca sensor ultrasonik",
+      "B": "Asisten percakapan otomatis (Chatbot Customer Service)",
+      "C": "Mesin pemotong akrilik otomatis berbasis koordinat laser",
+      "D": "Kamera tilang elektronik yang mendeteksi kecepatan kendaraan",
+      "E": "Sakelar lampu taman otomatis yang bekerja berdasarkan sensor cahaya"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 20,
+    "pertanyaan": "Sebelum sistem analisis sentimen ulasan produk dapat menghitung bobot tiap kata, kalimat ulasan seperti \"Pengiriman barang sangat cepat\" harus dipecah terlebih dahulu menjadi unit-unit kata terpisah (\"Pengiriman\", \"barang\", \"sangat\", \"cepat\"). Proses pemecahan kalimat ini disebut...",
+    "pilihan": {
+      "A": "Filtering (Penyaringan)",
+      "B": "Stemming (Pencarian Kata Dasar)",
+      "C": "Tokenization / Pemotongan Kata (Tokenisasi)",
+      "D": "Data Parsing",
+      "E": "Text Normalization"
+    },
+    "kunci": "C"
+  },
+  {
+    "id": 21,
+    "pertanyaan": "Dalam kode program pemroses pesan masuk pada chatbot, pengembang menyisipkan logika percabangan untuk membuang kata-kata penghubung atau kata depan yang tidak membawa makna inti (seperti \"yang\", \"dan\", \"di\", \"ke\"). Langkah pembersihan teks ini dikenal dengan istilah...",
+    "pilihan": {
+      "A": "Stopword Removal / Pemfilteran Kata",
+      "B": "Feature Extraction (Ekstraksi Fitur)",
+      "C": "Image Segmentation (Segmentasi Gambar)",
+      "D": "Intent Classification (Klasifikasi Niat)",
+      "E": "Labeling Process (Pelabelan Data)"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 22,
+    "pertanyaan": "Seorang penghuni rumah pintar mengucapkan perintah \"Nyalakan pendingin ruangan\" ke perangkat asisten suara. Rangkaian alur kerja NLP hingga perangkat fisik merespons perintah tersebut secara berurutan adalah...",
+    "pilihan": {
+      "A": "Input Suara -> Konversi Voice-to-Text -> Analisis Niat (Intent) -> Instruksi ke Aktuator",
+      "B": "Input Suara -> Instruksi ke Aktuator -> Konversi Voice-to-Text -> Analisis Niat",
+      "C": "Analisis Niat -> Input Suara -> Instruksi ke Aktuator -> Konversi Voice-to-Text",
+      "D": "Konversi Voice-to-Text -> Instruksi ke Aktuator -> Input Suara -> Analisis Niat",
+      "E": "Instruksi ke Aktuator -> Analisis Niat -> Konversi Voice-to-Text -> Input Suara"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 23,
+    "pertanyaan": "Pada baris paling awal sebuah berkas halaman web, pengembang selalu menuliskan deklarasi <!DOCTYPE html> sebelum menulis elemen utama dokumen. Fungsi krusial dari baris deklarasi tersebut adalah...",
+    "pilihan": {
+      "A": "Menampilkan teks judul utama situs pada bagian atas tab browser",
+      "B": "Menginformasikan spesifikasi standar versi HTML yang dipakai kepada browser agar tata letak dirender dengan tepat",
+      "C": "Memuat seluruh aset gambar dan video yang dibutuhkan halaman web",
+      "D": "Membuka koneksi langsung antara halaman web dengan server basis data",
+      "E": "Mendefinisikan skema warna latar belakang untuk seluruh isi halaman"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 24,
+    "pertanyaan": "Di dalam elemen induk HTML, struktur dokumen terbagi menjadi dua wadah utama, yakni head dan body. Pembagian fungsi yang tepat di antara kedua wadah struktur tersebut adalah...",
+    "pilihan": {
+      "A": "Wadah head berisi seluruh elemen visual layar, sedangkan wadah body menyimpan konfigurasi rahasia server",
+      "B": "Wadah head memuat metadata dan pengaturan teknis dokumen, sedangkan wadah body berisi seluruh konten visual yang tampil di layar pengguna",
+      "C": "Wadah head dikhususkan untuk menyusun tabel data, sedangkan wadah body hanya untuk menulis paragraf teks",
+      "D": "Wadah head bersifat tidak wajib dan boleh dihilangkan, sedangkan wadah body merupakan satu-satunya elemen wajib",
+      "E": "Wadah head menjalankan algoritma kecerdasan buatan, sedangkan wadah body merender animasi tiga dimensi"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 25,
+    "pertanyaan": "Seorang pengembang ingin menyisipkan pengaturan pengodean karakter (UTF-8), judul tab peramban, serta kata kunci untuk optimasi mesin pencari (SEO) yang tidak boleh muncul sebagai teks di area baca pengguna. Elemen struktur HTML yang tepat untuk meletakkan seluruh pengaturan ini adalah...",
+    "pilihan": {
+      "A": "Elemen Badan Dokumen (Body)",
+      "B": "Elemen Kepala Dokumen (Head)",
+      "C": "Elemen Paragraf Utama",
+      "D": "Elemen Footer Dokumen",
+      "E": "Elemen Pembungkus Media"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 26,
+    "pertanyaan": "Seorang pemula menuliskan elemen paragraf dan gambar di luar batas penutup elemen </body> pada berkas HTML-nya. Ketika berkas tersebut dibuka menggunakan browser modern, perilaku teknis yang terjadi adalah...",
+    "pilihan": {
+      "A": "Aplikasi browser langsung tertutup paksa (crash) dan memunculkan layar eror",
+      "B": "Browser tetap berupaya merender konten melalui mekanisme koreksi otomatis (parsing), namun struktur dokumen dinilai tidak valid secara standar hierarki",
+      "C": "Seluruh elemen di luar body otomatis terenkripsi menjadi karakter acak",
+      "D": "Berkas HTML tersebut otomatis terhapus dari direktori penyimpanan komputer",
+      "E": "Browser mengonversi tampilan halaman web menjadi berkas gambar statis"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 27,
+    "pertanyaan": "Sebuah elemen HTML yang utuh dan berpasangan dibangun oleh tiga bagian fundamental. Susunan bagian elemen yang sesuai dengan aturan penulisan HTML dari awal hingga akhir adalah...",
+    "pilihan": {
+      "A": "Isi Konten -> Tag Pembuka -> Tag Penutup",
+      "B": "Tag Pembuka -> Isi Konten -> Tag Penutup",
+      "C": "Tag Penutup -> Tag Pembuka -> Isi Konten",
+      "D": "Nama Atribut -> Nilai Atribut -> Tag Pembuka",
+      "E": "Tag Pembuka -> Tag Penutup -> Isi Konten"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 28,
+    "pertanyaan": "Pada penulisan elemen HTML berpasangan, tag penutup selalu diawali dengan karakter garis miring (/). Fungsi utama dari karakter garis miring pada tag penutup tersebut adalah...",
+    "pilihan": {
+      "A": "Mengubah seluruh huruf di dalam elemen menjadi format tulisan miring (italic)",
+      "B": "Menandai titik berakhirnya pengaruh suatu elemen sehingga tidak merembet ke elemen berikutnya",
+      "C": "Membuat tautan otomatis yang menghubungkan elemen ke halaman web lain",
+      "D": "Mengonversi nilai atribut statis menjadi variabel pemrograman dinamis",
+      "E": "Menunjukkan bahwa elemen tersebut memiliki prioritas eksekusi tertinggi"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 29,
+    "pertanyaan": "Saat membuat artikel web, seorang siswa menuliskan tag pembuka judul utama <h1>, mengetikkan teks judul, tetapi lupa menuliskan tag penutup </h1> sebelum menulis elemen paragraf <p> di bawahnya. Konsekuensi tampilan yang akan muncul di browser adalah...",
+    "pilihan": {
+      "A": "Teks paragraf di bawahnya ikut tampil besar dan tebal mengikuti format judul utama karena cakupan elemen <h1> belum diakhiri",
+      "B": "Browser menampilkan layar hitam kosong disertai pesan kesalahan sintaksis",
+      "C": "Seluruh teks artikel menghilang dan tidak dapat ditampilkan oleh browser",
+      "D": "Browser membatalkan proses pemuatan halaman dan memutus koneksi",
+      "E": "Teks paragraf tersebut otomatis dipindahkan ke dalam bagian head"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 30,
+    "pertanyaan": "Untuk memberikan informasi tambahan atau pengaturan spesifik pada sebuah elemen HTML, pengembang menambahkan atribut. Posisi penulisan atribut beserta nilainya yang sesuai aturan sintaks HTML adalah...",
+    "pilihan": {
+      "A": "Selalu dituliskan di dalam tag pembuka tepat setelah nama tag dengan pemisah spasi",
+      "B": "Selalu ditempatkan di dalam tag penutup setelah tanda garis miring",
+      "C": "Dituliskan di luar elemen, tepatnya pada baris paling bawah dokumen",
+      "D": "Disisipkan di tengah-tengah antara teks konten dan tag penutup",
+      "E": "Hanya diizinkan ditulis pada baris deklarasi <!DOCTYPE html>"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 31,
+    "pertanyaan": "Penulisan atribut pada elemen HTML umumnya mengikuti pola nama=\"nilai\". Keterkaitan fungsi yang benar antara nama atribut dan nilai atribut tersebut adalah...",
+    "pilihan": {
+      "A": "Nama atribut menetapkan jenis karakteristik/properti yang diatur, sedangkan nilai atribut menentukan isi atau ukuran spesifik dari pengaturan tersebut",
+      "B": "Nama atribut bertindak sebagai teks yang tampil di layar, sedangkan nilai atribut menjadi judul tab halaman",
+      "C": "Nama atribut disimpan di dalam bagian head, sedangkan nilai atribut diletakkan di bagian body",
+      "D": "Nama atribut berfungsi sebagai pembatas akhir elemen, sedangkan nilai atribut menjadi pembuka elemen",
+      "E": "Nama atribut bersifat pelengkap opsional, sedangkan nilai atribut merupakan penentu utama struktur dokumen"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 32,
+    "pertanyaan": "Saat menyisipkan foto ilustrasi pada artikel berita online, pengembang selalu mengisi atribut alt dengan kalimat deskripsi singkat mengenai isi foto tersebut. Manfaat paling krusial dari pengisian atribut ini bagi inklusivitas pengguna web adalah...",
+    "pilihan": {
+      "A": "Mempercepat proses kompresi dan pengunggahan foto ke server hosting",
+      "B": "Memungkinkan perangkat lunak pembaca layar (screen reader) membacakan deskripsi visual foto bagi pengguna tunanetra",
+      "C": "Meningkatkan ketajaman dan resolusi piksel foto secara otomatis",
+      "D": "Menyimpan salinan foto secara permanen di dalam cache penyimpanan browser",
+      "E": "Melindungi foto dari tindakan penyalinan atau pengunduhan oleh pengunjung situs"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 33,
+    "pertanyaan": "Pada elemen tautan navigasi (<a>), pengembang mengisi atribut href dengan alamat halaman tujuan, namun terjadi kesalahan penulisan satu huruf pada nama berkas tujuan tersebut. Dampak yang dialami pengguna saat mengklik tautan tersebut di browser adalah...",
+    "pilihan": {
+      "A": "Halaman tujuan akan terbuka secara ganda pada dua tab sekaligus",
+      "B": "Terjadi tautan rusak (broken link / error 404) karena browser gagal menemukan alamat tujuan yang ditunjuk",
+      "C": "Teks tautan pada halaman asal akan menghilang secara otomatis",
+      "D": "Browser mengubah seluruh tampilan halaman web menjadi format dokumen cetak",
+      "E": "Tautan tersebut otomatis mengalihkan pengguna ke halaman beranda mesin pencari"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 34,
+    "pertanyaan": "Atribut di dalam HTML dikelompokkan menjadi atribut global (global attribute) dan atribut khusus (specific attribute). Karakteristik utama yang mendefinisikan atribut global adalah...",
+    "pilihan": {
+      "A": "Atribut yang penggunaannya dibatasi hanya pada elemen media gambar dan video",
+      "B": "Atribut standar yang dapat disisipkan dan berfungsi secara universal pada hampir semua jenis elemen HTML",
+      "C": "Atribut yang bertugas menghubungkan halaman web secara langsung dengan server database",
+      "D": "Atribut yang secara otomatis menyembunyikan tampilan elemen dari layar browser",
+      "E": "Atribut yang dirancang khusus untuk mengatur tata letak baris pada tabel"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 35,
+    "pertanyaan": "Manakah di antara kelompok atribut HTML berikut yang seluruh anggotanya merupakan atribut khusus (hanya berfungsi valid apabila dipasang pada tag elemen tertentu saja)?",
+    "pilihan": {
+      "A": "Atribut identitas (id), atribut kelas (class), dan atribut gaya (style)",
+      "B": "Atribut sumber berkas (src), atribut rujukan tautan (href), dan atribut tindakan formulir (action)",
+      "C": "Atribut judul (title), atribut kelas (class), dan atribut identitas (id)",
+      "D": "Atribut gaya (style), atribut penjelas alternatif (alt), dan atribut identitas (id)",
+      "E": "Atribut bahasa (lang), atribut arah teks (dir), dan atribut kelas (class)"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 36,
+    "pertanyaan": "Seorang siswa mencoba menambahkan atribut src=\"foto.jpg\" ke dalam tag pembuka elemen paragraf (<p src=\"foto.jpg\">Halo</p>). Respons teknis yang dilakukan oleh mesin perender browser terhadap penulisan kode tersebut adalah...",
+    "pilihan": {
+      "A": "Browser langsung memunculkan gambar foto.jpg di sebelah teks paragraf",
+      "B": "Browser akan mengabaikan atribut src tersebut karena tidak memiliki fungsi yang relevan pada elemen paragraf",
+      "C": "Browser menghentikan pemuatan halaman dan menampilkan peringatan eror fatal",
+      "D": "Elemen paragraf tersebut otomatis berubah sifat menjadi tautan yang bisa diklik",
+      "E": "Teks di dalam paragraf dikonversi otomatis menjadi berkas pemutar media"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 37,
+    "pertanyaan": "Teknik menyisipkan satu elemen HTML di dalam elemen HTML lainnya dikenal sebagai elemen bersarang (nested element). Penerapan konsep elemen bersarang yang paling tepat dan terstruktur untuk menampilkan daftar poin materi adalah...",
+    "pilihan": {
+      "A": "Meletakkan elemen-elemen butir daftar (<li>) di dalam wadah elemen induk daftar (<ul> atau <ol>)",
+      "B": "Meletakkan elemen induk daftar (<ul>) di dalam setiap baris teks tanpa tag pembungkus butir",
+      "C": "Menempatkan tag penutup wadah daftar sebelum tag pembuka elemen butir pertama dituliskan",
+      "D": "Menyatukan seluruh teks poin ke dalam satu elemen tanpa memisahkan batas antarbutir",
+      "E": "Memasukkan struktur bagian kepala dokumen (<head>) ke dalam setiap butir daftar"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 38,
+    "pertanyaan": "Ketika menyusun struktur elemen bersarang (nested element), pengembang harus mematuhi aturan urutan penutupan tag agar struktur dokumen tetap valid. Kaidah penutupan tag yang benar adalah...",
+    "pilihan": {
+      "A": "Tag pembungkus luar harus ditutup lebih dulu dibandingkan tag anak di dalamnya",
+      "B": "Tag anak yang paling akhir dibuka wajib ditutup terlebih dahulu sebelum menutup tag induk di luarnya (prinsip LIFO)",
+      "C": "Tag induk dan tag anak cukup ditutup menggunakan satu tag penutup gabungan",
+      "D": "Urutan penutupan tag boleh dibolak-balik karena tidak memengaruhi pembacaan browser",
+      "E": "Tag anak yang berada di dalam elemen induk tidak perlu diberikan tag penutup"
+    },
+    "kunci": "B"
+  },
+  {
+    "id": 39,
+    "pertanyaan": "Seorang pengembang menuliskan struktur kode bersarang yang saling menyilang/tumpang tindih, seperti <p><b>Teks penting</p></b>, di mana tag induk ditutup sebelum tag anak selesai ditutup. Analisis dampak teknis dari kesalahan penulisan ini adalah...",
+    "pilihan": {
+      "A": "Memicu kekacauan hierarki pohon DOM (Document Object Model) yang berpotensi merusak tata letak CSS dan eksekusi JavaScript",
+      "B": "Editor kode akan otomatis menulis ulang dan memperbaiki berkas HTML asli di penyimpanan",
+      "C": "Browser akan memblokir akses halaman web sehingga tidak bisa diakses oleh pengguna",
+      "D": "Seluruh teks di dalam elemen anak otomatis berubah menjadi karakter simbol acak",
+      "E": "Elemen anak akan terlempar keluar dari struktur utama dokumen HTML"
+    },
+    "kunci": "A"
+  },
+  {
+    "id": 40,
+    "pertanyaan": "Diberikan hierarki struktur elemen HTML sebagai berikut: Elemen <div> membungkus elemen <section>, dan di dalam elemen <section> terdapat elemen <p>. Berdasarkan hubungan silsilah elemen (parent-child-descendant), pernyataan yang paling akurat adalah...",
+    "pilihan": {
+      "A": "Elemen <div> merupakan anak (child) dari <section>, sedangkan <p> adalah induk (parent) dari <div>",
+      "B": "Elemen <section> berperan sebagai induk (parent) bagi elemen <p>, sekaligus menjadi anak (child) bagi elemen <div>",
+      "C": "Elemen <p> dan elemen <div> memiliki kedudukan hierarki yang sejajar (sibling)",
+      "D": "Elemen <p> merupakan induk (parent) langsung bagi elemen <div> dan <section>",
+      "E": "Elemen <div> memiliki hubungan saudara sejajar (sibling) langsung dengan elemen <p>"
+    },
+    "kunci": "B"
+  }
+]
